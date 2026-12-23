@@ -2,8 +2,8 @@
 <h3 align="center"><strong>Computational Biologist | Bioinformatician | Single-cell & Multi-omics | Biomarker discovery & Translational insights</strong></h3>
 <br/>
 
-> 💻 **Expert in Omics Data Analysis for Healthcare**  
-> 🤖 **Exploring Machine Learning applications in biology & healthcare**  
+> 💻 **Expert in Omics Data Analysis**  
+> 🤖 **Exploring Machine Learning applications in biology**  
 > 🚀 **4+ years of experience in large-scale NGS data analysis & pipeline development**
 
 ### Languages :
@@ -13,16 +13,13 @@
 
 ## 🚀 Some Projects I've Worked On
 
-*My main projects are not yet accessible as they are in the process of being published*
-
 ### ✅[scRNA-seq analysis - Migratory ASC Subpopulation Analysis]
 Developed advanced bioinformatics approaches to identify and characterize a subpopulation of migratory **Adipose Stem Cells (ASCs)** during **muscle regeneration**. This project focused on determining the regulatory factors of ASC activation and migration and proposing actionable biomarkers for applied research.
 
 - Processed and analyzed **30,000+ cells** and **20,000+ genes** per sample across **3 organs** and **3 experimental conditions**.
-- Used **machine learning methods** such as **dimensionality reduction (PCA, UMAP)** and **unsupervised clustering (KNN)** to structure large scRNA-seq datasets.
 - Reconstructed **cellular trajectories** using **PAGA Tree** and **Palantir**, and modeled velocity with **Velocyto** to infer ASC migratory dynamics.
 - Integrated **CellChat** and **Nichenet** to infer intercellular communication networks and identify the cell type driving ASC activation.
-- Built a **supervised classification model** (logistic regression, random forest, XGBoost) to classify ASCs within FAPs with **76% recall** despite an **imbalanced dataset (2% ASCs)**.
+- Built a **supervised classification model** (logistic regression, random forest, XGBoost) to classify ASCs within FAPs with **82% recall** despite an **imbalanced dataset (2% ASCs)**.
 - Projected our mouse data onto a **human adipose tissue atlas** to enhance the transferability of results across species.
 
 ### ✅ pySCENIC-HPC [HPC-Optimized SCENIC Pipeline for Gene Regulatory Network Prediction]
